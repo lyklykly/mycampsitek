@@ -1,14 +1,12 @@
 {
-  "notified": [
-    "2026-12-12"
-  ],
+  "notified": [],
   "fail_count": 0,
   "last_heartbeat": "2026-11-09",
   "last_status": {
     "2026-12-05": "full",
-    "2026-12-12": "available",
+    "2026-12-12": "full",
     "2026-12-19": "full",
     "2026-12-26": "full"
   },
-  "last_check": "2026-11-29 23:55:15"
+  "last_check": "2026-11-30 08:29:44"
 }
